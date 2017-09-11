@@ -1,8 +1,8 @@
 ANSWER
 
-|AnserID|Content|Value|MetricID|
-|-------|-------|-----|--------|
-|       |       |     |        |
+|AnswerID|Content|Value|MetricID|
+|--------|-------|-----|--------|
+|        |       |     |        |
 
 
 CLASSIFICATION
