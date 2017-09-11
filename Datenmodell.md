@@ -5,6 +5,12 @@ ANSWER
 |        |       |     |        |
 
 
+CATEGORY
+
+|CategoryID|Category|
+|----------|--------|
+|          |        |
+
 CLASSIFICATION
 
 |ClassificationID|Description|Name|
@@ -45,3 +51,10 @@ QUESTION
 |QuestionID|Question|RequirementID|MetricID|
 |----------|--------|-------------|--------|
 |          |        |             |        |
+
+
+REQUIREMENT
+
+|RequirementID|Content|ClassificationID|CategoryID|Priority|
+|-------------|-------|----------------|----------|--------|
+|             |       |                |          |        |
