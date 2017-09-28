@@ -4,6 +4,7 @@
 |2) create Requirement                              |Creator|
 |3) create Question                                    |Creator|
 |4) create Metric                                        |Creator|
+|4.1) create Answer |Creator|
 |5) Evaluation                                            |Creator & Evaluator|
 |5.1) create Framework                               |Creator & Evaluator|
 |5.2) create FW Evaluation                           |Creator & Evaluator|
