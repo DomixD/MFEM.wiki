@@ -46,6 +46,13 @@ METRIC
 |        |           |
 
 
+PERMISSION
+
+|PermissionID|Permission|
+|------------|----------|
+|            |          |
+
+
 QUESTION
 
 |QuestionID|Question|RequirementID|MetricID|
@@ -58,3 +65,31 @@ REQUIREMENT
 |RequirementID|Content|ClassificationID|CategoryID|Priority|
 |-------------|-------|----------------|----------|--------|
 |             |       |                |          |        |
+
+
+ROLE_ACCESS
+
+|RoleAccessID|Role|
+|------------|----|
+|            |    |
+
+
+ROLE_ACCESS_PERMISSION
+
+|RoleAccessID|PermissionID|
+|------------|------------|
+|            |            |
+
+
+USER
+
+|UserID|UserName|Password|
+|------|--------|--------|
+|      |        |        |
+
+
+USER_ROLE_LIST
+
+|UserID|RoleAccessID|
+|------|------------|
+|      |            |
